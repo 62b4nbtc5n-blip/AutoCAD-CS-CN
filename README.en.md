@@ -84,7 +84,7 @@ dotnet run -c Release -- --draft
 
 ## Credits and licensing
 
-This repository ships no LICENSE file, matching upstream, and follows the rules in THIRD-PARTY.txt: this is a fan prototype, not a Valve or
+This repository ships no LICENSE file, matching upstream, and follows the rules in [THIRD-PARTY.txt](THIRD-PARTY.txt): this is a fan prototype, not a Valve or
 Autodesk product; Counter-Strike / Dust 2 geometry, character and weapon assets remain with their rights holders
 and are not redistributable under this project. This fork only changes code (language resources, team colours).
 

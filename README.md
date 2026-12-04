@@ -107,7 +107,7 @@ tests/         离线检查程序（不依赖 AutoCAD）
 
 ## 许可证与素材声明
 
-本仓库不附 LICENSE，与上游保持一致，遵循 THIRD-PARTY.txt 中的约定：
+本仓库不附 LICENSE，与上游保持一致，遵循 [THIRD-PARTY.txt](THIRD-PARTY.txt) 中的约定：
 这是同人原型，不是 Valve 或 Autodesk 的产品；Counter-Strike / Dust 2 的几何、角色与武器素材
 版权归各自权利方，不随本项目授予再分发权。本次改动仅涉及代码层（语言资源、队伍配色）。
 
