@@ -5,7 +5,7 @@
 
 > 这是一个同人原型，不是 Valve 或 Autodesk 的产品。
 
-[English](README.en.md) | [Русский](README.ru.md)
+[English](README.en.md) | [Русский（上游原文）](README.upstream.ru.md)
 
 ## 这个版本改了什么
 
@@ -86,13 +86,14 @@ dotnet build src/CadDustLab.csproj -c Release
 
 Autodesk 的 .NET API 通过 NuGet 包 `AutoCAD.NET`（依赖 `AutoCAD.NET.Core` / `AutoCAD.NET.Model`）还原，
 不需要安装 AutoCAD。只编某一个版本可以加 `-f net8.0-windows` 这样的参数。
+最小依赖：只编 AutoCAD 2020–2026 用 .NET SDK 8；要连 2027 模块一起编，需要 .NET SDK 10。
 
 游戏逻辑可以脱离 AutoCAD 跑离线检查：
 
 ```bash
 cd tests/preview
-dotnet run -c Release -- --language   # 三语界面与菜单
-dotnet run -c Release -- --draft      # 线稿渲染、遮挡、角色配色
+dotnet run -f net8.0 -c Release -- --language   # 三语界面与菜单
+dotnet run -f net8.0 -c Release -- --draft      # 线稿渲染、遮挡、角色配色
 ```
 
 ## 目录结构

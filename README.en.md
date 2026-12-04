@@ -5,7 +5,7 @@ Counter-Strike 1.6 played through AutoCAD's vector renderer on Dust 2, 5 vs 5 ag
 
 > Fan prototype. Not a Valve or Autodesk product.
 
-[中文](README.md) | [Русский](README.ru.md)
+[中文](README.md) | [Русский (upstream)](README.upstream.ru.md)
 
 ## What this build changes
 
@@ -73,13 +73,14 @@ dotnet build src/CadDustLab.csproj -c Release
 
 The Autodesk .NET API comes from the `AutoCAD.NET` NuGet package (plus `AutoCAD.NET.Core` / `AutoCAD.NET.Model`),
 so AutoCAD does not have to be installed. Build a single version with `-f net8.0-windows` and so on.
+.NET SDK 8 is enough for AutoCAD 2020–2026; the 2027 module (net10.0) needs .NET SDK 10.
 
 Game logic can be checked without AutoCAD:
 
 ```bash
 cd tests/preview
-dotnet run -c Release -- --language
-dotnet run -c Release -- --draft
+dotnet run -f net8.0 -c Release -- --language
+dotnet run -f net8.0 -c Release -- --draft
 ```
 
 ## Credits and licensing
