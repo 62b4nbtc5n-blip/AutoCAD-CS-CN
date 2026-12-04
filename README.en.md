@@ -46,7 +46,7 @@ Full AutoCAD on Windows x64. AutoCAD LT, macOS, 32-bit and third-party CAD (ZWCA
 
 ## Install
 
-1. Download `CS16-v1.1.0-中文版-AutoCAD2020-2027.zip` from [Releases](../../releases)
+1. Download `CS16-v1.2.0-中文版-AutoCAD2020-2027.zip` from [Releases](../../releases)
 2. Extract it anywhere (spaces in the path are fine)
 3. In AutoCAD create a blank drawing and type `_APPLOAD`
 4. Select `CS16.lsp` from the archive root, click Load, then Close

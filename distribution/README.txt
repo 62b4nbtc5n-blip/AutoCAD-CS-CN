@@ -1,4 +1,4 @@
-CS 1.6 — версия 1.1.0
+CS 1.6 — версия 1.2.0
 AutoCAD 2020–2027, Windows x64. Автор: mihonder.
 
 ЗАПУСК
@@ -47,8 +47,8 @@ CS16.bundle\Contents\. Сохраняйте соседние DLL вместе.
 
 УДАЛЕНИЕ
 Закройте AutoCAD и удалите добавленный CS16.bundle или CS16.lsp.
-Кэш этой версии: %LOCALAPPDATA%\CS16\portable\v1.1.0-...\.
-Журналы: %LOCALAPPDATA%\CS16\logs\v1.1.0\.
+Кэш этой версии: %LOCALAPPDATA%\CS16\portable\v1.2.0-...\.
+Журналы: %LOCALAPPDATA%\CS16\logs\v1.2.0\.
 
 СООБЩИТЬ ОБ ОШИБКЕ
 https://github.com/mihonder/AutoCAD-CS/issues/new/choose

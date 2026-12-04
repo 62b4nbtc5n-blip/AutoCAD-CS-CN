@@ -46,7 +46,7 @@
 
 ## 安装
 
-1. 到 [Releases](../../releases) 下载 `CS16-v1.1.0-中文版-AutoCAD2020-2027.zip`
+1. 到 [Releases](../../releases) 下载 `CS16-v1.2.0-中文版-AutoCAD2020-2027.zip`
 2. 解压到任意文件夹（路径可以有空格）
 3. AutoCAD 里新建一张空白图纸，输入 `_APPLOAD`
 4. 选择根目录的 `CS16.lsp` → 加载 → 关闭
